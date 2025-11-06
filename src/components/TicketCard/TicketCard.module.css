@@ -1,0 +1,259 @@
+.card {
+  background: #fff;
+  border-radius: 2px;
+  padding: 16px 20px;
+  margin-bottom: 8px;
+  border-left: 4px solid;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+
+.left {
+  flex: 0 0 240px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.badges {
+  display: flex;
+  gap: 8px;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.85);
+  line-height: 22px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: rgba(0, 0, 0, 0.45);
+  line-height: 22px;
+}
+
+.meta {
+  display: flex;
+  gap: 20px;
+  margin-top: 2px;
+}
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.label {
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.45);
+}
+
+.right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.timeSection {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 13px;
+  color: rgba(0, 0, 0, 0.65);
+  min-width: 150px;
+}
+
+.time {
+  white-space: nowrap;
+  line-height: 20px;
+}
+
+.owner {
+  flex: 1;
+  font-size: 13px;
+  color: rgba(0, 0, 0, 0.65);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.moreBtn {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #d9d9d9;
+  background: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  line-height: 1;
+  transition: all 0.3s;
+}
+
+.moreBtn:hover {
+  border-color: #40a9ff;
+  color: #40a9ff;
+}
+
+/* 历史数据卡片样式 */
+.historyCard {
+  background: #fff;
+  border-radius: 2px;
+  padding: 16px 20px;
+  margin-bottom: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+.historyHeader {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.expandIcon {
+  font-size: 10px;
+  color: rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  transition: transform 0.3s;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.expandIcon.expanded {
+  transform: rotate(90deg);
+}
+
+.historyLeft {
+  flex: 0 0 240px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.historyTitle {
+  font-size: 14px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.85);
+  line-height: 22px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.historyRight {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.historyTime {
+  font-size: 13px;
+  color: rgba(0, 0, 0, 0.65);
+  white-space: nowrap;
+  min-width: 200px;
+}
+
+.historyActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.subTicketCount {
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.25);
+  letter-spacing: 2px;
+}
+
+.subTickets {
+  margin-top: 12px;
+  padding-left: 22px;
+}
+
+.subTicket {
+  padding: 10px 16px;
+  background: #fafafa;
+  border-radius: 2px;
+  margin-bottom: 6px;
+}
+
+.subTicket:last-child {
+  margin-bottom: 0;
+}
+
+.subTicketContent {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.subTicketTitle {
+  font-size: 13px;
+  color: #1890ff;
+  cursor: pointer;
+  flex: 0 0 200px;
+}
+
+.subTicketTitle:hover {
+  text-decoration: underline;
+}
+
+.subTicketRight {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.45);
+}
+
+.subTicketTime {
+  min-width: 200px;
+}
+
+.subTicketOwner {
+  flex: 1;
+}
+
+.subTicketExecutor {
+  min-width: 150px;
+}
+
+.subTicketDeleteBtn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  line-height: 1;
+  transition: all 0.3s;
+}
+
+.subTicketDeleteBtn:hover {
+  color: #ff4d4f;
+}

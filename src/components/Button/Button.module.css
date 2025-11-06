@@ -1,0 +1,45 @@
+.button {
+  padding: 4px 15px;
+  font-size: 14px;
+  border-radius: 2px;
+  border: 1px solid;
+  cursor: pointer;
+  transition: all 0.3s;
+  height: 32px;
+  line-height: 22px;
+  font-weight: 400;
+}
+
+.default {
+  color: rgba(0, 0, 0, 0.85);
+  background-color: #fff;
+  border-color: #d9d9d9;
+}
+
+.default:hover {
+  color: #40a9ff;
+  border-color: #40a9ff;
+  background-color: #fff;
+}
+
+.primary {
+  color: #fff;
+  background-color: #1890ff;
+  border-color: #1890ff;
+}
+
+.primary:hover {
+  color: #fff;
+  background-color: #40a9ff;
+  border-color: #40a9ff;
+}
+
+.text {
+  border: none;
+  background: transparent;
+  color: #1890ff;
+}
+
+.text:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+}

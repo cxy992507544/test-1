@@ -1,0 +1,9 @@
+.badge {
+  display: inline-block;
+  padding: 0 8px;
+  font-size: 12px;
+  line-height: 20px;
+  border-radius: 2px;
+  white-space: nowrap;
+  font-weight: 400;
+}
